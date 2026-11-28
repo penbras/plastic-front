@@ -9,9 +9,8 @@ A turn-based toy soldier war game for Roblox.
 
 ## Monetization scripts
 `MonetizationConfig`, `MonetizationServer` and `SupportShop` add a tip jar and a Supporter chat tag.
-All IDs are 0, so the shop is hidden and purchases are untested.
+The pass and product IDs are set in `MonetizationConfig`. No purchase has been completed, so purchase handling is untested.
 
 ## Open items
-- Cover art is set in `LoadingScreen` and `MainMenu` (image 77868974792236).
 - Set the server size to 2.
 - No computer opponent.
