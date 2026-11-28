@@ -8,6 +8,7 @@
 - Tested in Studio before publishing: enter and leave lobby, helmet and display base placement, shop button shows "owned" for `penbras`, purchase prompt returns "You already own this item", match start as Green.
 - Not tested: purchase by a non-owner, the statue's buy prompt, what other players see, the live game.
 - Seen in testing: the lobby spawn faces away from the statue and sign; the Lobby button is partly cut off in a short window.
+- Both fixed in Studio at 20:15 ET and tested in a playtest; not yet published.
 
 ## Version 11
 **Status:** Published under account `penbras`, version 11, 19:39 ET. Studio showed "Place published. Eligible players can now play this place in Roblox." Studio reported it available to players ages 16+.

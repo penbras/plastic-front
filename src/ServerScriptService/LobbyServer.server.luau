@@ -72,6 +72,7 @@ spawn.Neutral = true
 spawn.Duration = 0
 spawn.Size = Vector3.new(6, 1, 6)
 spawn.Position = LOBBY_CENTER + Vector3.new(0, 0.5, -20)
+spawn.Orientation = Vector3.new(0, 180, 0) -- face the statue and sign
 spawn.Color = Color3.fromRGB(90, 98, 82)
 spawn.Material = Enum.Material.SmoothPlastic
 spawn.Parent = lobbyFolder
@@ -138,7 +139,7 @@ local function spawnInLobby(player: Player)
 		return
 	end
 	-- Fallback in case the spawn is ever disabled
-	character:PivotTo(CFrame.new(spawn.Position + Vector3.new(0, 4, 0)))
+	character:PivotTo(CFrame.new(spawn.Position + Vector3.new(0, 4, 0)) * CFrame.Angles(0, math.pi, 0))
 	local humanoid = character:FindFirstChildOfClass("Humanoid")
 	if humanoid then
 		humanoid.Died:Connect(function()

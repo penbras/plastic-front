@@ -154,6 +154,21 @@ local armyBtn = createTacticalButton(buttonStack, "ARMY BUILDER (200 PTS)", COLO
 local rulesBtn = createTacticalButton(buttonStack, "FIELD MANUAL (RULES)", COLORS.TanFaction)
 local lobbyBtn = createTacticalButton(buttonStack, "LOBBY (SHOW YOUR AVATAR)", COLORS.Border)
 
+-- Shrink the sidebar in short windows so all four buttons and the tagline stay visible.
+local sidebarScale = Instance.new("UIScale")
+sidebarScale.Parent = sidebar
+local function fitSidebar()
+	local height = menuGui.AbsoluteSize.Y
+	if height <= 0 then
+		return
+	end
+	local stackY = math.max(height * 0.42, height * 0.14 + 136)
+	buttonStack.Position = UDim2.fromOffset(0, stackY)
+	sidebarScale.Scale = math.min(1, (height - 12) / (stackY + 250))
+end
+menuGui:GetPropertyChangedSignal("AbsoluteSize"):Connect(fitSidebar)
+fitSidebar()
+
 -- Lobby: hide the menu, spawn the avatar in the walk-around lobby, show a way back.
 local EnterLobbyEvent = Remotes:WaitForChild("EnterLobby")
 local LeaveLobbyEvent = Remotes:WaitForChild("LeaveLobby")
