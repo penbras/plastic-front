@@ -12,6 +12,6 @@ A turn-based toy soldier war game for Roblox.
 All IDs are 0, so the shop is hidden and purchases are untested.
 
 ## Open items
-- Replace `YOUR_IMAGE_ID` in `LoadingScreen` and `MainMenu`.
+- Cover art is set in `LoadingScreen` and `MainMenu` (image 77868974792236).
 - Set the server size to 2.
 - No computer opponent.
