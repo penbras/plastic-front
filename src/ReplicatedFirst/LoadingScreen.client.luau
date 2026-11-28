@@ -8,7 +8,7 @@ ReplicatedFirst:RemoveDefaultLoadingScreen()
 local player = Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
 
-local COVER_IMAGE_ID = "rbxassetid://YOUR_IMAGE_ID" -- Paste your uploaded cover ID here
+local COVER_IMAGE_ID = "rbxassetid://77868974792236" -- Paste your uploaded cover ID here
 
 local TIPS = {
 	"TIP: The Green Republic treats Light Cover as Heavy Cover (+2 Save).",

@@ -5,7 +5,7 @@
 ## Update published 2026-11-27 (evening)
 - Published the existing place from Studio. Studio showed "Published. Eligible players can play now."
 - Includes the tip jar and Supporter tag scripts. IDs were 0 in that publish; real IDs went out in a second publish at 19:12 ET.
-- Does not include cover art (upload not completed).
+- Cover art was added later (image 77868974792236); not yet published.
 - The live game was not played after this update.
 
 ## Source
@@ -25,7 +25,7 @@ Main menu, faction select (Green), match start, unit selection, over-range move 
 Successful move, shooting, charging, Army Builder, full match, two players, purchases, the live published game.
 
 ## Open items
-- Cover art: upload, then replace `YOUR_IMAGE_ID` in LoadingScreen and MainMenu.
+- Cover art: set in Studio (image 77868974792236), awaiting publish.
 - Purchases: pass and tips created; IDs published 2026-11-27 19:12 ET. Purchase handling and the live game are untested.
 - Server size 2 not set. A player who picks a faction restarts the match.
 - No computer opponent; a solo player controls both sides.

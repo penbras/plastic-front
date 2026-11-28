@@ -8,7 +8,7 @@ local playerGui = player:WaitForChild("PlayerGui")
 local Remotes = ReplicatedStorage:WaitForChild("Remotes")
 local SelectFactionEvent = Remotes:WaitForChild("SelectFaction")
 
-local COVER_IMAGE_ID = "rbxassetid://YOUR_IMAGE_ID" -- Paste your uploaded cover ID here
+local COVER_IMAGE_ID = "rbxassetid://77868974792236" -- Paste your uploaded cover ID here
 
 if not player:GetAttribute("LoadingComplete") then
 	player:GetAttributeChangedSignal("LoadingComplete"):Wait()
