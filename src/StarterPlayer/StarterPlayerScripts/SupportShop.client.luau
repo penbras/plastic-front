@@ -56,6 +56,22 @@ if Config.SupporterPassId > 0 then
 	end)
 end
 
+if Config.ArmyManPassId > 0 then
+	local skin = button("Green Army Man skin (R$500)", panel)
+	local function refreshSkin()
+		if player:GetAttribute("OwnsArmyMan") then
+			skin.Text = "Green Army Man: owned"
+		end
+	end
+	player:GetAttributeChangedSignal("OwnsArmyMan"):Connect(refreshSkin)
+	refreshSkin()
+	skin.Activated:Connect(function()
+		if not player:GetAttribute("OwnsArmyMan") then
+			MarketplaceService:PromptGamePassPurchase(player, Config.ArmyManPassId)
+		end
+	end)
+end
+
 for _, tip in Config.Tips do
 	if tip.ProductId > 0 then
 		button(tip.Label, panel).Activated:Connect(function()
