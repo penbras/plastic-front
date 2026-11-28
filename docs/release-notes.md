@@ -26,7 +26,7 @@ Successful move, shooting, charging, Army Builder, full match, two players, purc
 
 ## Open items
 - Cover art: upload, then replace `YOUR_IMAGE_ID` in LoadingScreen and MainMenu.
-- Purchases: prices not confirmed; pass and products not created.
+- Purchases: pass and tips created and IDs set in Studio; not yet published. Purchase handling untested.
 - Server size 2 not set. A player who picks a faction restarts the match.
 - No computer opponent; a solo player controls both sides.
 - Menu tagline hidden behind the first button in a small window.

@@ -17,6 +17,12 @@ Rule: nothing that changes combat. No paid random items.
 
 
 ## Code status
-Tip jar and Supporter chat tag written (MonetizationConfig, MonetizationServer, SupportShop). Published with the place on 2026-11-27. Studio playtest showed no errors from them. IDs are 0, so the shop is hidden and purchases are untested.
+Tip jar and Supporter chat tag (MonetizationConfig, MonetizationServer, SupportShop).
 
-Proposed prices (not yet confirmed): Supporter pass 499; tips 25/100/250.
+Created on Roblox 2026-11-27, managed pricing off:
+- Supporter pass: 499 Robux, ID 2100439571
+- Small tip: 25 Robux, ID 3737112539
+- Medium tip: 100 Robux, ID 3737112620
+- Large tip: 250 Robux, ID 3737112676
+
+IDs are set in Studio and in this repo, but not yet published to the live place. In a Studio playtest the shop button listed all four items and the Small tip prompt showed 25 Robux. No purchase was completed, so purchase handling is untested.
