@@ -1,6 +1,6 @@
 # Plastic Front: release notes (2026-11-27)
 
-**Status:** Version 13 published under account `penbras` on 2026-11-27 at 19:55 ET (details below).
+**Status:** Version 14 published under account `penbras` on 2026-11-27 at 20:15 ET.
 
 ## In version 13
 - Walk-around lobby, opened from the main menu. Back to Menu removes the avatar.
@@ -8,7 +8,7 @@
 - Tested in Studio before publishing: enter and leave lobby, helmet and display base placement, shop button shows "owned" for `penbras`, purchase prompt returns "You already own this item", match start as Green.
 - Not tested: purchase by a non-owner, the statue's buy prompt, what other players see, the live game.
 - Seen in testing: the lobby spawn faces away from the statue and sign; the Lobby button is partly cut off in a short window.
-- Both fixed in Studio at 20:15 ET and tested in a playtest; not yet published.
+- Both fixed and published in version 14 (20:15 ET), tested in a Studio playtest first.
 
 ## Version 11
 **Status:** Published under account `penbras`, version 11, 19:39 ET. Studio showed "Place published. Eligible players can now play this place in Roblox." Studio reported it available to players ages 16+.
