@@ -28,6 +28,5 @@ Created on Roblox 2026-11-27, managed pricing off:
 IDs are set and were published to the live place on 2026-11-27 at 19:12 ET. In a Studio playtest the shop button listed all four items and the Small tip prompt showed 25 Robux. No purchase was completed, so purchase handling is untested.
 
 ## Green Army Man skin (added 2026-11-27)
-Game pass, 500 Robux, cosmetic only. Code: `ArmyManSkin` (server), button in `SupportShop`, ID in `MonetizationConfig.ArmyManPassId`.
-Not yet created on Roblox: the ID is 0, so the shop button is hidden and the script does nothing.
-The skin recolors the avatar green plastic and adds a helmet and display base. Avatars now appear in the lobby (`LobbyServer`), reached from the main menu's "LOBBY (SHOW YOUR AVATAR)" button. The lobby has a showcase statue; once the pass ID is set, its pedestal gets a buy prompt. Untested in Studio.
+Game pass 2099923573, 500 Robux, on sale, managed pricing off, cosmetic only. Code: `ArmyManSkin` (server), button in `SupportShop`, ID in `MonetizationConfig.ArmyManPassId`.
+Published in version 13 with the lobby (`LobbyServer`). In a Studio playtest the skin, helmet and base showed correctly on the avatar. `penbras`, the pass creator, is treated as owning it, so the purchase prompt returned "You already own this item". A purchase by a non-owner is untested.
