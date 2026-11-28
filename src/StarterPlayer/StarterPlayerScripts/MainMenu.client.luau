@@ -35,29 +35,21 @@ menuGui.IgnoreGuiInset = true
 menuGui.ResetOnSpawn = false
 menuGui.Parent = playerGui
 
-local bgImage = Instance.new("ImageLabel")
-bgImage.Size = UDim2.new(1.08, 0, 1.08, 0)
-bgImage.Position = UDim2.new(-0.04, 0, -0.04, 0)
-bgImage.BackgroundColor3 = COLORS.DarkBg
-bgImage.Image = COVER_IMAGE_ID
-bgImage.ScaleType = Enum.ScaleType.Crop
-bgImage.Parent = menuGui
+local backdrop = Instance.new("Frame")
+backdrop.Size = UDim2.fromScale(1, 1)
+backdrop.BackgroundColor3 = COLORS.DarkBg
+backdrop.BorderSizePixel = 0
+backdrop.ZIndex = 0
+backdrop.Parent = menuGui
 
-task.spawn(function()
-	while menuGui.Parent do
-		local t1 = TweenService:Create(bgImage, TweenInfo.new(14, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut), {
-			Position = UDim2.new(-0.07, 0, -0.02, 0)
-		})
-		t1:Play()
-		t1.Completed:Wait()
-		if not menuGui.Parent then break end
-		local t2 = TweenService:Create(bgImage, TweenInfo.new(14, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut), {
-			Position = UDim2.new(-0.01, 0, -0.06, 0)
-		})
-		t2:Play()
-		t2.Completed:Wait()
-	end
-end)
+-- Cover art sits to the right of the menu and is never cropped
+local bgImage = Instance.new("ImageLabel")
+bgImage.Position = UDim2.new(0, 400, 0, 0)
+bgImage.Size = UDim2.new(1, -420, 1, 0)
+bgImage.BackgroundTransparency = 1
+bgImage.Image = COVER_IMAGE_ID
+bgImage.ScaleType = Enum.ScaleType.Fit
+bgImage.Parent = menuGui
 
 local vignette = Instance.new("Frame")
 vignette.Size = UDim2.fromScale(1, 1)

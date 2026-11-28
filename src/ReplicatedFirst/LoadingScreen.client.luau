@@ -30,7 +30,7 @@ local background = Instance.new("ImageLabel")
 background.Size = UDim2.fromScale(1, 1)
 background.BackgroundColor3 = Color3.fromRGB(15, 17, 14)
 background.Image = COVER_IMAGE_ID
-background.ScaleType = Enum.ScaleType.Crop
+background.ScaleType = Enum.ScaleType.Fit
 background.Parent = screenGui
 
 local overlay = Instance.new("Frame")
