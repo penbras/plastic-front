@@ -1,41 +1,34 @@
 # Plastic Front: release notes (2026-11-27)
 
-**Status:** Published on Roblox under account `penbras`. Studio reported it available to players ages 16+.
+**Status:** Published on Roblox under account `penbras`, version 11, 19:39 ET. Studio showed "Place published. Eligible players can now play this place in Roblox." Studio reported it available to players ages 16+.
 
-## Update published 2026-11-27 (evening)
-- Published the existing place from Studio. Studio showed "Published. Eligible players can play now."
-- Includes the tip jar and Supporter tag scripts. IDs were 0 in that publish; real IDs went out in a second publish at 19:12 ET.
-- Cover art (image 77868974792236) was added and repositioned later; those code changes are not yet published.
-- The live game was not played after this update.
+## In version 11
+- Cover art (image 77868974792236) shown uncropped on the loading screen and to the right of the menu.
+- Movement increased (reported as unwinnable): Rifleman and Support 6" to 9", Heavy Weapon 4" to 6", Vehicle/Commander 8" to 12", Juggernaut 3" to 5".
+- "Support the game" button moved to the right edge so it no longer covers the menu or unit card.
+- Tip jar and Supporter pass (published earlier).
 
-## Movement increase (not yet published)
-- Rifleman and Support 6" to 9", Heavy Weapon 4" to 6", Vehicle/Commander 8" to 12", Juggernaut 3" to 5". In-game rules text updated.
-- Reason: reported as unwinnable. The rug halves Green movement and does not affect Tan.
-- Playtest: one Rifleman move of 7.1" accepted. A full match has not been played.
+## Balance note
+The rug halves Green movement and does not affect Tan (faction design) and sits in front of most Green starting positions. Board size and rug placement unchanged.
 
-## Source
-- Built from `PlasticFront_Roblox_Complete_v7.zip` (6 Luau scripts).
-- The files in `archive/` appear to be older versions of GameManager and UnitData.
-
-## Changes made for release
-- `Players.CharacterAutoLoads = false` (a place setting; set in `default.project.json`).
-- Devices: Computer only.
-- Roblox AI data sharing: off. Team Create: on (default). Description: blank.
-- Content questions (16+ and 18+): both answered No.
+## Game page
+Cover art saved as thumbnail on both thumbnail tabs; Roblox moderation result not checked. Icon not set.
 
 ## Tested in Studio
-Main menu, faction select (Green), match start, unit selection, over-range move rejection, End Phase, WASD camera (before the avatar fix). After the fix: match start with no avatar.
+Main menu, faction select, match start, unit selection, successful and over-range moves, End Phase, shop button and tip prompt.
 
 ## Not tested
-Successful move, shooting, charging, Army Builder, full match, two players, purchases, the live published game.
+Shooting, charging, Army Builder recruiting, full match, two players, completed purchases, the live published game.
 
 ## Open items
-- Cover art: set and repositioned in Studio (full art, right of the menu; checked in a playtest), awaiting publish.
-- Thumbnail: cover art saved on both thumbnail tabs (Home Page shows Active); visible to players after Roblox moderation. Icon not set.
-- In a small window the "Support the game" button overlaps "Field Manual".
-- Purchases: pass and tips created; IDs published 2026-11-27 19:12 ET. Purchase handling and the live game are untested.
 - Server size 2 not set. A player who picks a faction restarts the match.
 - No computer opponent; a solo player controls both sides.
-- Menu tagline hidden behind the first button in a small window.
+- Menu tagline hidden behind the first button in a very short window.
 - Asset `203785492` fails to load (source not identified).
 - Under-16 access needs extra Roblox steps ("Expand your audience").
+
+## Source and settings
+- Built from `PlasticFront_Roblox_Complete_v7.zip`. Files in `archive/` appear to be older versions of GameManager and UnitData.
+- `Players.CharacterAutoLoads = false` (set in `default.project.json`).
+- Devices: Computer only. Roblox AI data sharing: off. Team Create: on. Description: blank.
+- Content questions (16+ and 18+): both answered No.

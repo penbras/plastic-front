@@ -15,8 +15,8 @@ gui.DisplayOrder = 50
 gui.Parent = player:WaitForChild("PlayerGui")
 
 local panel = Instance.new("Frame")
-panel.AnchorPoint = Vector2.new(0, 1)
-panel.Position = UDim2.new(0, 12, 1, -56)
+panel.AnchorPoint = Vector2.new(1, 0.5)
+panel.Position = UDim2.new(1, -220, 0.5, 0)
 panel.Size = UDim2.fromOffset(200, 0)
 panel.AutomaticSize = Enum.AutomaticSize.Y
 panel.BackgroundTransparency = 1
@@ -41,8 +41,9 @@ local function button(text: string, parent: Instance): TextButton
 end
 
 local toggle = button("Support the game", gui)
-toggle.AnchorPoint = Vector2.new(0, 1)
-toggle.Position = UDim2.new(0, 12, 1, -12)
+-- Right edge, middle: clear of the menu buttons, unit card and combat log
+toggle.AnchorPoint = Vector2.new(1, 0.5)
+toggle.Position = UDim2.new(1, -12, 0.5, 0)
 toggle.Activated:Connect(function()
 	panel.Visible = not panel.Visible
 end)
