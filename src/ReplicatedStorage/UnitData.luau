@@ -6,7 +6,7 @@ UnitData.STUDS_PER_INCH = 2 -- 1 inch = 2 studs
 UnitData.Units = {
 	Rifleman = {
 		Cost = 5,
-		Move = 6,
+		Move = 9,
 		Shoot = 4,
 		Save = 5,
 		Range = 12,
@@ -14,7 +14,7 @@ UnitData.Units = {
 	},
 	Support = {
 		Cost = 10,
-		Move = 6,
+		Move = 9,
 		Shoot = 5,
 		Save = 5,
 		Range = 12,
@@ -22,7 +22,7 @@ UnitData.Units = {
 	},
 	HeavyWeapon = {
 		Cost = 15,
-		Move = 4,
+		Move = 6,
 		Shoot = 3,
 		Save = 6,
 		Range = 24,
@@ -31,7 +31,7 @@ UnitData.Units = {
 	},
 	VehicleCommander = {
 		Cost = 25,
-		Move = 8,
+		Move = 12,
 		Shoot = 3,
 		Save = 4,
 		Range = 24,
@@ -65,7 +65,7 @@ UnitData.FactionUpgrades = {
 		Faction = "Green",
 		AllowedUnits = { HeavyWeapon = true },
 		Cost = 4,
-		Description = "4+ Save, Move reduced to 3\""
+		Description = "4+ Save, Move reduced to 5\""
 	},
 	Saboteur = {
 		Faction = "Tan",

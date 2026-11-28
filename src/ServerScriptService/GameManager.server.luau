@@ -643,7 +643,7 @@ Remotes.MoveUnit.OnServerEvent:Connect(function(player, unitModel, targetPos)
 
 	local moveInches = stats.Move
 	if unitModel:GetAttribute("FactionUpgrade") == "Juggernaut" then
-		moveInches = 3
+		moveInches = 5
 	end
 
 	if activeFaction == "Tan" and strategyActive.RunAndGun

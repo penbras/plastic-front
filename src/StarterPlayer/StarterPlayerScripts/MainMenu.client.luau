@@ -289,10 +289,10 @@ rBody.TextXAlignment = Enum.TextXAlignment.Left
 rBody.TextYAlignment = Enum.TextYAlignment.Top
 rBody.Text = [[
 ARMY BUDGET: 200 Points
-• Rifleman (5 pts)       — Move 6" | Shoot 4+ | Save 5+ | Range 12"
-• Support (10 pts)       — Move 6" | Shoot 5+ | Save 5+ | Medic (4+) / Radio (12" cmd)
-• Heavy Weapon (15 pts)  — Move 4" | Shoot 3+ | Save 6+ | Range 24" | AP & Blast
-• Vehicle/Cmdr (25 pts)  — Move 8" | Shoot 3+ | Save 4+ | Range 24" | Leader Aura
+• Rifleman (5 pts)       — Move 9" | Shoot 4+ | Save 5+ | Range 12"
+• Support (10 pts)       — Move 9" | Shoot 5+ | Save 5+ | Medic (4+) / Radio (12" cmd)
+• Heavy Weapon (15 pts)  — Move 6" | Shoot 3+ | Save 6+ | Range 24" | AP & Blast
+• Vehicle/Cmdr (25 pts)  — Move 12" | Shoot 3+ | Save 4+ | Range 24" | Leader Aura
 • Melee Upgrades (+2 pts)— Bayonet (-1 Save), Shovel (6 = 2 wounds), Rifle Butt
 
 TURN PHASES (5 ROUNDS):

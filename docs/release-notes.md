@@ -8,6 +8,11 @@
 - Cover art (image 77868974792236) was added and repositioned later; those code changes are not yet published.
 - The live game was not played after this update.
 
+## Movement increase (not yet published)
+- Rifleman and Support 6" to 9", Heavy Weapon 4" to 6", Vehicle/Commander 8" to 12", Juggernaut 3" to 5". In-game rules text updated.
+- Reason: reported as unwinnable. The rug halves Green movement and does not affect Tan.
+- Playtest: one Rifleman move of 7.1" accepted. A full match has not been played.
+
 ## Source
 - Built from `PlasticFront_Roblox_Complete_v7.zip` (6 Luau scripts).
 - The files in `archive/` appear to be older versions of GameManager and UnitData.

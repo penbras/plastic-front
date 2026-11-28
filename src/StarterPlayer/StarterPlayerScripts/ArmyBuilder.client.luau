@@ -22,10 +22,10 @@ local COLORS = {
 
 local UNIT_ORDER = { "Rifleman", "Support", "HeavyWeapon", "VehicleCommander" }
 local UNIT_LABELS = {
-	Rifleman = { Name = "Rifleman / Scout", Desc = "Move 6\" | Shoot 4+ | Save 5+ | Range 12\"" },
-	Support = { Name = "Support (Medic / Radio)", Desc = "Move 6\" | Shoot 5+ | Save 5+ | Range 12\"" },
-	HeavyWeapon = { Name = "Heavy Weapon", Desc = "Move 4\" | Shoot 3+ | Save 6+ | Range 24\" | AP & Blast" },
-	VehicleCommander = { Name = "Vehicle / Commander", Desc = "Move 8\" | Shoot 3+ | Save 4+ | Range 24\" | Aura & Blast" }
+	Rifleman = { Name = "Rifleman / Scout", Desc = "Move 9\" | Shoot 4+ | Save 5+ | Range 12\"" },
+	Support = { Name = "Support (Medic / Radio)", Desc = "Move 9\" | Shoot 5+ | Save 5+ | Range 12\"" },
+	HeavyWeapon = { Name = "Heavy Weapon", Desc = "Move 6\" | Shoot 3+ | Save 6+ | Range 24\" | AP & Blast" },
+	VehicleCommander = { Name = "Vehicle / Commander", Desc = "Move 12\" | Shoot 3+ | Save 4+ | Range 24\" | Aura & Blast" }
 }
 local MELEE_CYCLE = { "None", "Bayonet", "Shovel", "RifleButt" }
 

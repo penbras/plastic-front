@@ -253,7 +253,7 @@ local function updateMoveGhostPreview()
 
 	local maxInches = stats.Move
 	if selectedUnit:GetAttribute("FactionUpgrade") == "Juggernaut" then
-		maxInches = 3
+		maxInches = 5
 	end
 	if selectedUnit:GetAttribute("Faction") == "Tan" and ReplicatedStorage:GetAttribute("RunAndGunActive")
 		and (unitType == "Rifleman" or unitType == "Support") then
@@ -724,7 +724,7 @@ local function updateRangeRing()
 	local ringColor = COLORS.MoveRing
 	if phase == "Movement" then
 		if selectedUnit:GetAttribute("FactionUpgrade") == "Juggernaut" then
-			radiusInches = 3
+			radiusInches = 5
 		end
 		if selectedUnit:GetAttribute("Faction") == "Tan" and ReplicatedStorage:GetAttribute("RunAndGunActive")
 			and (unitType == "Rifleman" or unitType == "Support") then
