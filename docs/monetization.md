@@ -15,3 +15,8 @@ Rule: nothing that changes combat. No paid random items.
 10. Seasonal cosmetic pass, 399-599 (high, ongoing)
 11. Mystery packs (not recommended)
 
+
+## Code status
+Tip jar and Supporter chat tag written (MonetizationConfig, MonetizationServer, SupportShop). Published with the place on 2026-11-27. Studio playtest showed no errors from them. IDs are 0, so the shop is hidden and purchases are untested.
+
+Proposed prices (not yet confirmed): Supporter pass 499; tips 25/100/250.
