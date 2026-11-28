@@ -22,7 +22,9 @@ local REQUIRED_REMOTES = {
 	"MedicRevive",
 	"RequestRematch",
 	"DiceRoll",
-	"VisualFX"
+	"VisualFX",
+	"EnterLobby",
+	"LeaveLobby"
 }
 
 for _, remoteName in ipairs(REQUIRED_REMOTES) do

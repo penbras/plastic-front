@@ -30,4 +30,4 @@ IDs are set and were published to the live place on 2026-11-27 at 19:12 ET. In a
 ## Green Army Man skin (added 2026-11-27)
 Game pass, 500 Robux, cosmetic only. Code: `ArmyManSkin` (server), button in `SupportShop`, ID in `MonetizationConfig.ArmyManPassId`.
 Not yet created on Roblox: the ID is 0, so the shop button is hidden and the script does nothing.
-The skin recolors the avatar green plastic and adds a helmet and display base. Because `CharacterAutoLoads` is false, no avatar spawns in this place, so buyers would not see the skin until avatars are added (for example a lobby). Untested in Studio.
+The skin recolors the avatar green plastic and adds a helmet and display base. Avatars now appear in the lobby (`LobbyServer`), reached from the main menu's "LOBBY (SHOW YOUR AVATAR)" button. The lobby has a showcase statue; once the pass ID is set, its pedestal gets a buy prompt. Untested in Studio.

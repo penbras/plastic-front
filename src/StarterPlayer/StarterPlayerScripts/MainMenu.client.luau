@@ -152,6 +152,48 @@ stackLayout.Parent = buttonStack
 local deployBtn = createTacticalButton(buttonStack, "DEPLOY TO BATTLEFIELD", COLORS.AccentRed)
 local armyBtn = createTacticalButton(buttonStack, "ARMY BUILDER (200 PTS)", COLORS.GreenFaction)
 local rulesBtn = createTacticalButton(buttonStack, "FIELD MANUAL (RULES)", COLORS.TanFaction)
+local lobbyBtn = createTacticalButton(buttonStack, "LOBBY (SHOW YOUR AVATAR)", COLORS.Border)
+
+-- Lobby: hide the menu, spawn the avatar in the walk-around lobby, show a way back.
+local EnterLobbyEvent = Remotes:WaitForChild("EnterLobby")
+local LeaveLobbyEvent = Remotes:WaitForChild("LeaveLobby")
+
+local lobbyHud = Instance.new("ScreenGui")
+lobbyHud.Name = "LobbyHud"
+lobbyHud.ResetOnSpawn = false
+lobbyHud.Enabled = false
+lobbyHud.Parent = playerGui
+
+local backBtn = Instance.new("TextButton")
+backBtn.AnchorPoint = Vector2.new(0.5, 0)
+backBtn.Position = UDim2.new(0.5, 0, 0, 12)
+backBtn.Size = UDim2.fromOffset(220, 40)
+backBtn.BackgroundColor3 = COLORS.AccentRed
+backBtn.Font = Enum.Font.GothamBold
+backBtn.TextSize = 16
+backBtn.TextColor3 = COLORS.TextMain
+backBtn.Text = "BACK TO MENU"
+backBtn.Parent = lobbyHud
+Instance.new("UICorner", backBtn).CornerRadius = UDim.new(0, 4)
+
+lobbyBtn.MouseButton1Click:Connect(function()
+	menuGui.Enabled = false
+	lobbyHud.Enabled = true
+	pcall(function()
+		StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.Chat, true)
+		StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.PlayerList, true)
+	end)
+	EnterLobbyEvent:FireServer()
+end)
+
+backBtn.Activated:Connect(function()
+	LeaveLobbyEvent:FireServer()
+	lobbyHud.Enabled = false
+	menuGui.Enabled = true
+	pcall(function()
+		StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.All, false)
+	end)
+end)
 
 local factionModal = Instance.new("Frame")
 factionModal.Size = UDim2.new(0, 680, 0, 390)
