@@ -25,4 +25,4 @@ Created on Roblox 2026-11-27, managed pricing off:
 - Medium tip: 100 Robux, ID 3737112620
 - Large tip: 250 Robux, ID 3737112676
 
-IDs are set in Studio and in this repo, but not yet published to the live place. In a Studio playtest the shop button listed all four items and the Small tip prompt showed 25 Robux. No purchase was completed, so purchase handling is untested.
+IDs are set and were published to the live place on 2026-11-27 at 19:12 ET. In a Studio playtest the shop button listed all four items and the Small tip prompt showed 25 Robux. No purchase was completed, so purchase handling is untested.

@@ -4,7 +4,7 @@
 
 ## Update published 2026-11-27 (evening)
 - Published the existing place from Studio. Studio showed "Published. Eligible players can play now."
-- Includes the tip jar and Supporter tag scripts. All IDs are 0, so the shop button stays hidden.
+- Includes the tip jar and Supporter tag scripts. IDs were 0 in that publish; real IDs went out in a second publish at 19:12 ET.
 - Does not include cover art (upload not completed).
 - The live game was not played after this update.
 
@@ -26,7 +26,7 @@ Successful move, shooting, charging, Army Builder, full match, two players, purc
 
 ## Open items
 - Cover art: upload, then replace `YOUR_IMAGE_ID` in LoadingScreen and MainMenu.
-- Purchases: pass and tips created and IDs set in Studio; not yet published. Purchase handling untested.
+- Purchases: pass and tips created; IDs published 2026-11-27 19:12 ET. Purchase handling and the live game are untested.
 - Server size 2 not set. A player who picks a faction restarts the match.
 - No computer opponent; a solo player controls both sides.
 - Menu tagline hidden behind the first button in a small window.
